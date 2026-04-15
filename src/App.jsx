@@ -2,7 +2,7 @@ import "./App.css"
 import Header from "./components/Header"
 import SobreMi from "./components/SobreMi"
 import ListaProyectos from "./components/ListaProyectos"
-import Footer from "./components/Footer"
+import Contacto from "./components/Contacto"
 
 function App() {
   const proyectos = [
@@ -12,7 +12,7 @@ function App() {
       descripcion:
         "Aplicación web moderna para gestionar propiedades, alquileres, contratos, pagos e inquilinos desde cualquier dispositivo.",
       tecnologias: ["React", "Node.js", "MongoDB"],
-      link: "https://github.com/tuusuario/proyecto-inmobiliaria",
+      link: "https://github.com/FranciscoMoral5/Inmobiliaria",
     },
     {
       id: 2,
@@ -20,7 +20,7 @@ function App() {
       descripcion:
         "E-commerce responsive con catálogo de productos, carrito y diseño adaptable a celulares y computadoras.",
       tecnologias: ["React", "JavaScript", "CSS"],
-      link: "https://github.com/tuusuario/tienda-online",
+      link: "https://github.com/FranciscoMoral5/pp1-front",
     },
     {
       id: 3,
@@ -28,7 +28,7 @@ function App() {
       descripcion:
         "Juego simple desarrollado en React que simula una tragamonedas usando componentes, props, estado y eventos.",
       tecnologias: ["React", "Vite", "CSS"],
-      link: "https://github.com/tuusuario/slot-machine-react",
+      link: "https://github.com/FranciscoMoral5/CASINO",
     },
   ]
 
@@ -62,13 +62,9 @@ function App() {
         
 
           <ListaProyectos proyectos={proyectos} />
+          
         </section>
-
-        <Footer
-          email="franmoral227@gmail.com"
-          github="https://github.com/FranciscoMoral5"
-          whatsapp="https://wa.me/5493535697859"
-        />
+        <Contacto />
       </div>
     </div>
   )
